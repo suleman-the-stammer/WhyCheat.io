@@ -7,4 +7,4 @@ const validateUser = require('../Middleware/auth')
 router.get('/dashboardStatistics', validateUser, DashboardController.DashboardStatistics)
 
 
-module.exports = router
+module.exports = router;
